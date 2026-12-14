@@ -1,3 +1,4 @@
+import os
 from openai import OpenAI
 from flask import Flask, request, jsonify, render_template_string
 
